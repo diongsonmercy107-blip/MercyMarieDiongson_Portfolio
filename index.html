@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid white;
+      margin-top: 10px;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1e3a8a;
+      cursor: pointer;
+    }
+
+    .content {
+      display: none;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #555;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 22px;
+      }
+
+      .profile img {
+        width: 90px;
+        height: 90px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>My Portfolio</h1>
+  <div class="profile">
+    <img src="profile.jpg" alt="Profile Picture">
+    <p>Mercy Marie Diongson</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2 onclick="toggleContent('about')">Personal Information</h2>
+    <div class="content" id="about">
+      <p><strong>Name:</strong> Mercy Marie Diongson</p>
+      <p><strong>Course:</strong> BSIT</p>
+      <p><strong>Year:</strong> 3rd Year</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 onclick="toggleContent('objective')">Career Objective</h2>
+    <div class="content" id="objective">
+      <p>
+        To become a skilled IT professional and continuously improve my abilities
+        in programming and web development.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2 onclick="toggleContent('skills')">Skills</h2>
+    <div class="content" id="skills">
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 onclick="toggleContent('projects')">Projects</h2>
+    <div class="content" id="projects">
+      <p>No projects yet.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 onclick="toggleContent('contact')">Contact Information</h2>
+    <div class="content" id="contact">
+      <p>Email: yourname@email.com</p>
+      <p>Facebook: facebook.com/yourname</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+  function toggleContent(id) {
+    const content = document.getElementById(id);
+    content.style.display =
+      content.style.display === "block" ? "none" : "block";
+  }
+</script>
+
+</body>
+</html>
